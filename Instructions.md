@@ -1,4 +1,4 @@
-### Switching file or methods
+### <u> Switching file or methods </u>
 
 | Action | Description |
 | --- | --- |
@@ -11,15 +11,14 @@
 | Click on "Idx:" button | Popup appears to change to index, must be int and lesser than number files |
 | Click on "Filter:" button | Popup appears, users able to filter by image/video name, height, width, etc |
 
-### Saving / Copying to clipboard
+### <u> Saving / Copying to clipboard </u>
 | Action | Description |
 | --- | --- |
 | Ctrl/Cmd + c | Copy current view in display to clipboard, can be pasted elsewhere |
 | Ctrl/Cmd + s | File window popup appears for saving current view to a file |
 
-### Video Controls
+### <u> Video Controls </u>
 ![Video Controls](https://github.com/shaunhwq/visual_comparison/assets/48981455/031a5c3a-678a-4a01-9815-db9dee0e8e8f)
-
 
 | Action | Description |
 | --- | --- |
@@ -31,7 +30,7 @@
 
 - Will not appear if there are no videos
 
-### Image Zoom
+### <u> Image Zoom </u>
 
 | Action | Description |
 | --- | --- |
