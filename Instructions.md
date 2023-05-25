@@ -22,8 +22,8 @@
 
 | Action | Description |
 | --- | --- |
-| Click on "" button | Restarts the video |
-| Press "space", "⏵" | Pauses/Plays the video |
+| Click on "⏮" button | Restarts the video |
+| Press "space", "⏵", or "⏸" | Pauses/Plays the video |
 | Click on video slider | Skips to selected part of video |
 | Click on "+1", "-1", "+10", "-10" buttons | Skips to next or previous 1 or 10 frames |
 | Click on frame number button | Specify frame to skip to |
