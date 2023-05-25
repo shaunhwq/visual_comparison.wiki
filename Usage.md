@@ -1,5 +1,5 @@
-### <u> Root Folder </u>
-File structure must follow:
+### <u> Folder Structure </u>
+Your files should be stored in the following manner:
 
 ```
 root
