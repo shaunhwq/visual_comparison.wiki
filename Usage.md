@@ -1,3 +1,23 @@
+### <u> Installation </u>
+
+Create a virtual environment with Python 3.8. Then,
+
+```
+pip3 install customtkinter opencv-python pillow tqdm
+```
+
+Next, install the necessary package for the copy image to clipboard feature
+```
+# MacOS - None
+
+# Windows
+pip3 install pywin32
+
+# Linux
+pip3 install klembord
+```
+
+
 ### <u> Folder Structure </u>
 Your files should be stored in the following manner:
 
