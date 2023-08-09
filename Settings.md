@@ -29,7 +29,7 @@
 | Title | Description |
 | --- | --- |
 | prev_file | Button to change to previous file |
-| next_file | Button to change to nextfile |
+| next_file | Button to change to next file |
 | prev_file_alternate | Alternate button to change to previous file |
 | next_file_alternate | Alternate button to change to next file |
 | pause_video | Button to pause video playback |
