@@ -10,6 +10,7 @@
 | Title | Description |
 | --- | --- |
 | interpolation_type | Interpolation type used to resize image when size of display image exceeds screen size |
+| fast_loading_threshold_ms | Fast loading used when holding the file change buttons (prev_file, next_file) to quickly skip files. Threshold determines when fast loading activates |
 
 ### <u> Zoom </u>
 
