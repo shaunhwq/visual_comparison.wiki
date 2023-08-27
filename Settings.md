@@ -11,6 +11,7 @@
 | --- | --- |
 | interpolation_type | Interpolation type used to resize image when size of display image exceeds screen size |
 | fast_loading_threshold_ms | Fast loading used when holding the file change buttons (prev_file, next_file) to quickly skip files. Threshold determines when fast loading activates |
+| ctk_corner_radius | Sets corner radius for CTkButton, CTkEntry, CTkOptionMenu, CTkCheckBox, CTkComboBox widgets. Set to 0 if your system is unable to render corners properly |
 
 ### <u> Zoom </u>
 
