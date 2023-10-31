@@ -8,8 +8,8 @@
 | Press <kbd>1</kbd> to <kbd>9</kbd> | Switches to specific mode, or toggles back to comparison mode. Shows single method |
 | Press <kbd>z</kbd> or <kbd>c</kbd> or  <kbd>↑</kbd> or <kbd>↓</kbd> | Show previous or next method |
 | Click on <kbd>Method:</kbd> | Popup appears to select methods to show |
-| Click on <kbd>Idx:</kbd> | Popup appears to change to index, must be int and lesser than number files |
-| Click on <kbd>Filter:</kbd> | Popup appears, users able to filter by image/video name, height, width, etc |
+| Click on search icon | Popup appears to let users perform search operations |
+| Click on filter icon | Popup appears, users able to filter by image/video name, height, width, etc |
 
 ### <u> Saving / Copying to clipboard </u>
 | Action | Description |
